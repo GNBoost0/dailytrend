@@ -78,6 +78,13 @@ export default async function ArticlePage({ params }: { params: { topic: string;
             <article className="flex-1 max-w-3xl prose-article">
               <div dangerouslySetInnerHTML={{__html: html_}} />
 
+              {(params.topic === 'finance' || params.topic === 'crypto') && (
+                <div className="mt-8 p-4 rounded-xl text-sm leading-relaxed" style={{background:'var(--bg-secondary)', border:'1px solid var(--border)', color:'var(--text-secondary)'}}>
+                  <p className="font-bold mb-1" style={{color:'var(--text-primary)'}}>⚠️ Avertissement</p>
+                  <p>Cet article est publié à titre purement informatif et ne constitue pas un conseil en investissement, financier ou en trading. Les marchés financiers et les crypto-actifs comportent un risque de perte en capital. Avant toute décision, consultez un conseiller financier professionnel. <Link href="/mentions-legales" className="underline">En savoir plus</Link>.</p>
+                </div>
+              )}
+
               {/* Bloc auteur en bas d'article */}
               <div className="mt-12 p-6 rounded-2xl flex flex-col sm:flex-row items-center sm:items-start gap-5" style={{background:'var(--bg-secondary)', border:'1px solid var(--border)'}}>
                 <img src="/images/author-julian-colpart.png" alt="Julian COLPART" className="w-20 h-20 rounded-full object-cover shrink-0" />

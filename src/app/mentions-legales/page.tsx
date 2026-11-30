@@ -49,6 +49,11 @@ export default function MentionsPage() {
             <p>DailyTrend s'efforce de fournir des informations aussi précises que possible. Toutefois, le site ne pourra être tenu responsable des omissions, des inexactitudes et des carences dans la mise à jour, qu'elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations.</p>
             <p>Les informations diffusées sur le site sont présentées à titre informatif et n'ont pas de valeur contractuelle. Malgré les mises à jour régulières, le site ne peut être tenu responsable de l'utilisation des informations contenues dans ses pages.</p>
 
+            <h2>Absence de conseil financier</h2>
+            <p>Les contenus publiés sur DailyTrend, notamment dans les rubriques Finance, Crypto &amp; Blockchain et IA, sont rédigés à <strong>titre purement informatif et journalistique</strong>. Ils ne constituent en aucun cas un conseil en investissement, un conseil financier, fiscal, juridique ou en trading, ni une recommandation personnalisée d'achat, de vente ou de détention d'actifs financiers (cryptomonnaies, actions, obligations, produits d'épargne ou tout autre instrument financier).</p>
+            <p>Les marchés financiers et les crypto-actifs comportent un risque de perte en capital, voire de perte totale. Les performances passées ne préjugent pas des performances futures. Toute décision d'investissement doit être prise après consultation d'un conseiller financier professionnel agréé, en connaissance de l'ensemble des risques.</p>
+            <p>L'éditeur ne saurait être tenu responsable de toute décision financière prise sur la seule base des informations publiées sur le site.</p>
+
             <h2>Liens hypertextes</h2>
             <p>Le site peut contenir des liens vers d'autres sites. DailyTrend n'exerce aucun contrôle sur le contenu de ces sites tiers et ne saurait être tenu responsable de leur contenu ou de leur politique de confidentialité.</p>
 
