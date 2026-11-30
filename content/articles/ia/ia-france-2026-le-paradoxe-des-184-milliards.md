@@ -7,6 +7,7 @@ tags: ["ia", "economie", "france", "productivite", "formation"]
 image: "/images/articles/ia-france-2026-le-paradoxe-des-184-milliards.jpg"
 author: "DailyTrend"
 readingTime: 12
+---
 C'est un paradoxe économique absolu. L'intelligence artificielle n'a jamais été aussi riche, puissante et omniprésente dans les stratégies d'entreprises françaises, avec un marché qui franchit le seuil symbolique des 18,4 milliards d'euros. Pourtant, dans le même temps, la productivité globale de l'économie française marque le pas, laissant les économistes perplexes face à ce "miracle sans croissance".
 
 On nous promettait une explosion de l'efficacité, voilà qu'on obtient une bulle d'investissements.
