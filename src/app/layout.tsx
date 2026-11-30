@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { AdSenseScript } from '@/components/Adsense';
+import { Analytics } from '@vercel/analytics/react';
 import EngagementPrompt from '@/components/EngagementPrompt';
 import './globals.css';
 
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AdSenseScript />
         {children}
         <EngagementPrompt />
+        <Analytics />
       </body>
     </html>
   );
