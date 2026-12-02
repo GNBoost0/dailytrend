@@ -4,7 +4,7 @@ description: "Loin de la Silicon Valley, des innovations santé low-cost transfo
 date: "2026-12-02"
 topic: "bien-etre"
 tags: ["santé frugale", "mHealth", "innovation santé", "téléphone mobile"]
-image: "/images/articles/sante-frugale-revolution-tech-qui-vient-des-pays-du-sud.jpg"
+image: "/images/articles/sante-frugale-la-revolution-tech-qui-vient-des-pays-du-sud.jpg"
 author: "DailyTrend"
 readingTime: 9
 ---
