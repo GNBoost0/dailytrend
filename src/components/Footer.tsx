@@ -9,10 +9,15 @@ import NotificationModal from './NotificationModal';
 export default function Footer() {
   const [notifOpen, setNotifOpen] = useState(false);
 
+  const isStandalone = typeof window !== 'undefined' && window.matchMedia('(display-mode: standalone)').matches;
+
   const handleInstall = () => {
     const prompt = consumeDeferredPrompt();
     if (prompt) {
       prompt.prompt();
+    } else if (isStandalone) {
+      alert('✅ DailyTrend est déjà installé ! Tu es dans l\'application.');
+      return;
     } else {
       // Fallback : instructions manuelles
       const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
