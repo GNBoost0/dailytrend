@@ -4,7 +4,7 @@ description: "Bruxelles poursuit la France devant la CJUE pour non-transposition
 date: "2026-12-04"
 topic: "cyber"
 tags: ["NIS 2", "Bruxelles", "cybersécurité", "conformité"]
-image: "/images/articles/nis-2-france-devant-la-justice-europeenne.jpg"
+image: "/images/articles/nis-2-la-france-trainee-devant-la-justice-europeenne-pour-retard.jpg"
 author: "DailyTrend"
 readingTime: 9
 ---
