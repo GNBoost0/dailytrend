@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { onPromptAvailable, consumeDeferredPrompt } from '@/lib/pwa';
 
-const VAPID_PUBLIC_KEY = 'BD4Tnqty_Ax67GWwG9ctM203c_ay3nLi_J0hzuGjTZ6LAYhq_OqrFB6WUUik8NMVs8F2a7mLoqvcM_J_gEaPa7Q';
+const VAPID_PUBLIC_KEY = 'PFH5dRr_cHde0ZLBsjsOlHFFFiR-4-79HoDr_h849E5mc_0Y6Af6QugyxXihRUnZr4xEH3WTJKvcyUOtacrjkg';
 
 function urlBase64ToUint8Array(base64: string) {
   const padding = '='.repeat((4 - base64.length % 4) % 4);
@@ -151,7 +151,7 @@ export default function EngagementPrompt() {
         applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
       });
 
-      await fetch('/api/push-subscribe', {
+      await fetch('https://api.send-by-me.com/dt-push/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'subscribe', subscription: subscription.toJSON() }),
