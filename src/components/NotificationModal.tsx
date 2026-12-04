@@ -28,7 +28,7 @@ async function ensureServiceWorker(): Promise<ServiceWorkerRegistration> {
 async function subscriptionKeyMatches(sub: PushSubscription): Promise<boolean> {
   try {
     const current = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
-    const appKey = new Uint8Array(sub.applicationServerKey || new ArrayBuffer(0));
+    const appKey = new Uint8Array((sub as any).applicationServerKey || new ArrayBuffer(0));
     if (appKey.length !== current.length) return false;
     for (let i = 0; i < current.length; i++) if (appKey[i] !== current[i]) return false;
     return true;
