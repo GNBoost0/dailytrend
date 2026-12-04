@@ -24,6 +24,17 @@ async function ensureServiceWorker(): Promise<ServiceWorkerRegistration> {
   });
 }
 
+
+async function subscriptionKeyMatches(sub: PushSubscription): Promise<boolean> {
+  try {
+    const current = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
+    const appKey = new Uint8Array(sub.applicationServerKey || new ArrayBuffer(0));
+    if (appKey.length !== current.length) return false;
+    for (let i = 0; i < current.length; i++) if (appKey[i] !== current[i]) return false;
+    return true;
+  } catch { return false; }
+}
+
 interface NotificationModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -49,6 +60,13 @@ export default function NotificationModal({ isOpen, onClose }: NotificationModal
       }
       const reg = await ensureServiceWorker();
       const sub = await reg.pushManager.getSubscription();
+      if (sub && !(await subscriptionKeyMatches(sub))) {
+        // Abonnement signé avec une ancienne clé VAPID (invalide côté serveur) → purger
+        try { await sub.unsubscribe(); } catch {}
+        localStorage.removeItem('dt-engagement');
+        setStatus('disabled');
+        return;
+      }
       setStatus(sub ? 'enabled' : 'disabled');
     } catch {
       setStatus('disabled');
@@ -67,6 +85,8 @@ export default function NotificationModal({ isOpen, onClose }: NotificationModal
       }
 
       const reg = await ensureServiceWorker();
+      const stale = await reg.pushManager.getSubscription();
+      if (stale) { try { await stale.unsubscribe(); } catch {} }
       const subscription = await reg.pushManager.subscribe({
         userVisibleOnly: true,
         applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
