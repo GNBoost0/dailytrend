@@ -21,7 +21,7 @@ L'indicateur *Fear & Greed* n'est pas un gadget marketing pour traders du dimanc
 
 D'après l'analyse récente de YouHodler, ce chiffre de 11/100 coïncide avec une réalité brutale : le Bitcoin a corrigé de près de 47 % depuis son plus haut historique (ATH) atteint récemment à 126 272 $ [Source 5].
 
-Imaginez le scénario. Tu as acheté le sommet, convaincu que l'or numérique allait прямо vers la lune sans poser de questions. Quelques semaines plus tard, ton portefeuille a perdu la moitié de sa valeur. C'est le choc thermique. C'est ce moment précis où la main tremble pour appuyer sur le bouton "Vendre".
+Imaginez le scénario. Tu as acheté le sommet, convaincu que l'or numérique allait пpямo vers la lune sans poser de questions. Quelques semaines plus tard, ton portefeuille a perdu la moitié de sa valeur. C'est le choc thermique. C'est ce moment précis où la main tremble pour appuyer sur le bouton "Vendre".
 
 Mais attention, ne confondons pas émotion et fondamental. Si l'indicateur est dans le rouge, c'est que la majorité des vendeurs ont déjà paniqué. Historiquement, ces zones d'extrême peur ont souvent signalé des points d'entrée intéressants pour les investisseurs avec de l'estomac. [Prévisions Bitcoin 2026 : après l'ATH, le choc des réalités](/crypto/previsions-bitcoin-2026-apres-lath-le-choc-des-realites).
 

@@ -55,7 +55,7 @@ Le tissu adipeux brun (BAT), cette graisse « bonne » qui brûle des calories p
 
 ### Réponse anti-inflammatoire
 
-Les cytokines pro-inflammatoires (IL-6, TNF-α) diminuent tandis que les cytokines anti-inflammatoires augmentent. Une étude de 2023 publiée dans le *Journal of Thermal Biology* a montré que dix séances de cryothérapie sur trois semaines réduisaient les niveaux de CRP (protéine C-réactive) de **42%** chez des sujets présentant une inflammation chronique modérée. C'est comparable à certains anti-inflammatoires pharmacologiques, sans les effets secondaires gastro-intestinaux.
+Les cytokines pro-inflammatoires (IL-6, TNF-a) diminuent tandis que les cytokines anti-inflammatoires augmentent. Une étude de 2023 publiée dans le *Journal of Thermal Biology* a montré que dix séances de cryothérapie sur trois semaines réduisaient les niveaux de CRP (protéine C-réactive) de **42%** chez des sujets présentant une inflammation chronique modérée. C'est comparable à certains anti-inflammatoires pharmacologiques, sans les effets secondaires gastro-intestinaux.
 
 ## Ce que la science ne dit PAS encore
 

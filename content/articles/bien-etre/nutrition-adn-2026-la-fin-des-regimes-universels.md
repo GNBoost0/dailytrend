@@ -43,7 +43,7 @@ Ce ne sont pas des théories. Ce sont des associations validées par des centain
 | **CYP1A2** | Métabolisme de la caféine | Métaboliseur lent | Café après 14h = sommeil perturbé |
 | **MTHFR** | Métabolisme du folate (B9) | Variante C677T | Besoin accru de folate, risque cardiovasculaire |
 | **FTO** | Stockage des graisses | Allèle rs9939609 A | Sensibilité calorique augmentée, +3 kg en moyenne |
-| **APOE** | Réponse aux graisses alimentaires | Allèle ε4 | Cholestérol +15 à 25% avec graisses saturées |
+| **APOE** | Réponse aux graisses alimentaires | Allèle e4 | Cholestérol +15 à 25% avec graisses saturées |
 | **LCT** | Digestion du lactose | Variante -13910C | Intolérance au lactose confirmée |
 | **TCF7L2** | Métabolisme du glucose | Allèle rs7903146 T | Risque diabète type 2 × 1.5, sensibilité aux sucres |
 | **VDR** | Métabolisme de la vitamine D | Variante Bsm | Besoin en vitamine D augmenté de 30 à 50% |
@@ -72,8 +72,8 @@ La différence fondamentale est simple : **la nutrigénétique ne te dit pas quo
 
 Prenons un exemple concret. Deux personnes mangent le même repas : saumon, avocat, quinoa.
 
-- **Personne A** (APOE ε3/ε3, FTO normal, métaboliseur rapide de la caféine) : ses lipoprotéines transportent efficacement les graisses, son inflammation reste basse, son énergie est stable.
-- **Personne B** (APOE ε3/ε4, FTO rs9939609 A/A, métaboliseur lent) : son cholestérol LDL grimpe de 15%, ses triglycérides aussi, et l'inflammation mesurable via la protéine C-réactive augmente de 20%.
+- **Personne A** (APOE e3/e3, FTO normal, métaboliseur rapide de la caféine) : ses lipoprotéines transportent efficacement les graisses, son inflammation reste basse, son énergie est stable.
+- **Personne B** (APOE e3/e4, FTO rs9939609 A/A, métaboliseur lent) : son cholestérol LDL grimpe de 15%, ses triglycérides aussi, et l'inflammation mesurable via la protéine C-réactive augmente de 20%.
 
 Même repas. Conséquences radicalement différentes. C'est pour ça que ton régime keto a marché pour ton collègue mais pas pour toi.
 

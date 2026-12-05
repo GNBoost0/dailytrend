@@ -36,7 +36,7 @@ La nutrigénétique — la branche de la génétique qui étudie l'impact des g�
 |---|---|---|
 | **MTHFR (rs1801133)** | Méthylation, métabolisme des folates | Besoin accru en folates ou vitamine B9 active |
 | **FTO (rs9939609)** | Régulation de l'appétit, stockage des graisses | Prédisposition à la prise de poids selon le régime |
-| **APOE (ε2/ε3/ε4)** | Métabolisme des lipides, risque cardio | Tolérance plus ou moins forte aux graisses saturées |
+| **APOE (e2/e3/e4)** | Métabolisme des lipides, risque cardio | Tolérance plus ou moins forte aux graisses saturées |
 | **CYP1A2 (rs762551)** | Métabolisme de la caféine | Métaboliseur lent ou rapide → impact sur le café |
 | **LCT (rs4988235)** | Production de lactase | Intolérance au lactose plus ou moins marquée |
 | **FADS1 (rs174547)** | Conversion des acides gras oméga-3 | Efficacité variable à transformer les graisses végétales |

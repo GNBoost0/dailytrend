@@ -11,7 +11,7 @@ readingTime: 9
 
 Oublie l'image de la France pays suiveur en technologie. L'écosystème IA tricolore vient de franchir un cap qui force le respect : **780 startups en activité, 13 milliards d'euros levés cumulés et 36 000 emplois directs**. Et ces chiffres ne viennent pas d'un bureau d'études optimiste — ils sont corroborés par le mapping 2026 de France Digitale, dévoilé lors de l'AI Day le 19 mai dernier à Paris.
 
-Ce qui frappe, c'est la nature de ce qui se construit. La France ne se contente pas d'emballer des API américaines dans des interfaces франçaises. Elle développe ses propres modèles fondamentaux, ses propres infrastructures, ses propres briques technologiques. La preuve par les chiffres, les acteurs et les secteurs.
+Ce qui frappe, c'est la nature de ce qui se construit. La France ne se contente pas d'emballer des API américaines dans des interfaces фpaнçaises. Elle développe ses propres modèles fondamentaux, ses propres infrastructures, ses propres briques technologiques. La preuve par les chiffres, les acteurs et les secteurs.
 
 ## Les chiffres qui changent la donne
 

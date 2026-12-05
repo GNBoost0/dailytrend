@@ -83,7 +83,7 @@ Le plus grand tour de force de ces réseaux, c'est la gestion de la sortie. Au b
 
 C'est là que le franchiseur intervient. Il détient un "droit de préemption" sur ton fonds de commerce. En clair, s'il trouve que ton affaire est rentable, il peut te racheter tes parts au prix qu'il a lui-même fixé via ses experts (souvent basés sur un multiple très bas de l'EBE - Excédent Brut d'Exploitation). 
 
-Il rachète ton бизнеса avec l'argent qu'il a gagné grâce à tes redevances, le transforme en succursale (géré en direct par le réseau), et empoche la totalité des bénéfices. L'entrepreneur local n'était qu'un "financeur de transition", un amortisseur de risque. Le risque de lancement et de maturation était pour toi. Les bénéfices à maturité, c'est pour la tête de réseau.
+Il rachète ton бизнeca avec l'argent qu'il a gagné grâce à tes redevances, le transforme en succursale (géré en direct par le réseau), et empoche la totalité des bénéfices. L'entrepreneur local n'était qu'un "financeur de transition", un amortisseur de risque. Le risque de lancement et de maturation était pour toi. Les bénéfices à maturité, c'est pour la tête de réseau.
 
 C'est un jeu à somme nulle pour l'exploitant. Beaucoup comprennent aujourd'hui qu'ils ont acheté une "franchise", c'est-à-dire une forme de salariat très risqué, sans les avantages du salariat (chômage, protection sociale de base garantie par l'employeur).
 

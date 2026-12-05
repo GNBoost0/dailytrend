@@ -1,5 +1,5 @@
 ---
-title: "Peptides anti-âge : quand le pape tancе la Silicon Valley"
+title: "Peptides anti-âge : quand le pape tance la Silicon Valley"
 description: "Bryan Johnson, la quête de l'immortalité et une encyclique qui fustige l'optimisation permanente. Le biohacking est-il devenu une religion ? Analyse."
 date: "2026-12-05"
 topic: "bien-etre"

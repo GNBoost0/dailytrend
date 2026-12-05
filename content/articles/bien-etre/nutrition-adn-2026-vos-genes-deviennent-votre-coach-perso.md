@@ -61,7 +61,7 @@ Voici les variants qui intéressent le plus les nutritionnistes génétiques cet
 
 | Gène | Ce qu'il contrôle | Risque si variant défavorable | Action recommandée |
 |---|---|---|---|
-| **APOE** | Métabolisme des graisses, risque Alzheimer | Forme ε4 : mauvaise gestion du cholestérol | Réduire gras saturé à <7% calories |
+| **APOE** | Métabolisme des graisses, risque Alzheimer | Forme e4 : mauvaise gestion du cholestérol | Réduire gras saturé à <7% calories |
 | **FTO** | Régulation de l'appétit, stockage des graisses | Variante « risque » : prise de poids facilitée | Protéines à 25% + activité physique soutenue |
 | **MTHFR** | Méthylation, acide folique | Mutation C677T : B9 inactive | Supplémentation en méthylfolate (5-MTHF) |
 | **COMT** | Dégradation des catécholamines (dopamine, adrénaline) | Variant lent : stress, anxiété | Limiter caféine ; favoriser magnésium |
@@ -97,7 +97,7 @@ Karim, triathlète amateur, ne progresse plus malgré un entraînement rigoureux
 
 ### Scénario 3 : le quadra qui veut vieillir bien
 
-Antoine, 45 ans, veut éviter le destin cardiovasculaire de son père. Test APOE : forme **ε3/ε4**, risque modéré. Plan d'action : gras saturés ramenés sous 7 % des calories, huile d'olive à volonté, oméga-3 à 2 g/jour, activité physique quotidienne. Trois ans plus tard, son cholestérol LDL a chuté de 25 % sans statines.
+Antoine, 45 ans, veut éviter le destin cardiovasculaire de son père. Test APOE : forme **e3/e4**, risque modéré. Plan d'action : gras saturés ramenés sous 7 % des calories, huile d'olive à volonté, oméga-3 à 2 g/jour, activité physique quotidienne. Trois ans plus tard, son cholestérol LDL a chuté de 25 % sans statines.
 
 ## Les limites : ne tombe pas dans le culte
 

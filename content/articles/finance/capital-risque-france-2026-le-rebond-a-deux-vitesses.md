@@ -118,7 +118,7 @@ Le rebond du capital-risque en 2026 ne profite pas à tout le monde. Pour les po
 
 Le capital-risque français entre dans une décennie de sélectivité. La qualité du dossier et la profondeur technologique pèsent désormais davantage que la taille du marché adressé. C'est une excellente nouvelle pour les meilleurs. Une catastrophe pour les autres.
 
-D'autant que la concurrence pour les rares tickets disponibles s'intensifie. Les [ETI françaises](/finance/eti-2026-lor-cache-que-les-fonds-sarrachent), particulièrement, attirent les fonds de growth et de private equity qui раньше investissaient dans la tech. Ce mouvement assèche encore un peu plus le pool disponible pour les early stage.
+D'autant que la concurrence pour les rares tickets disponibles s'intensifie. Les [ETI françaises](/finance/eti-2026-lor-cache-que-les-fonds-sarrachent), particulièrement, attirent les fonds de growth et de private equity qui paньшe investissaient dans la tech. Ce mouvement assèche encore un peu plus le pool disponible pour les early stage.
 
 ## Sources
 
