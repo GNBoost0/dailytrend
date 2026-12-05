@@ -9,8 +9,15 @@ function urlBase64ToUint8Array(base64: string) {
   const padding = '='.repeat((4 - base64.length % 4) % 4);
   const b64 = (base64 + padding).replace(/-/g, '+').replace(/_/g, '/');
   const raw = globalThis.atob(b64);
-  const arr = new Uint8Array(raw.length);
+  let arr = new Uint8Array(raw.length);
   for (let i = 0; i < raw.length; i++) arr[i] = raw.charCodeAt(i);
+  // Clé stockée sans le préfixe 0x04 du point P-256 non compressé — subscribe() l'exige (65 octets)
+  if (arr.length === 64) {
+    const full = new Uint8Array(65);
+    full[0] = 0x04;
+    full.set(arr, 1);
+    arr = full;
+  }
   return arr;
 }
 

@@ -8,8 +8,15 @@ function urlBase64ToUint8Array(base64: string) {
   const padding = '='.repeat((4 - base64.length % 4) % 4);
   const b64 = (base64 + padding).replace(/-/g, '+').replace(/_/g, '/');
   const raw = globalThis.atob(b64);
-  const arr = new Uint8Array(raw.length);
+  let arr = new Uint8Array(raw.length);
   for (let i = 0; i < raw.length; i++) arr[i] = raw.charCodeAt(i);
+  // Clé stockée sans le préfixe 0x04 du point P-256 non compressé — subscribe() l'exige (65 octets)
+  if (arr.length === 64) {
+    const full = new Uint8Array(65);
+    full[0] = 0x04;
+    full.set(arr, 1);
+    arr = full;
+  }
   return arr;
 }
 
@@ -29,8 +36,10 @@ async function subscriptionKeyMatches(sub: PushSubscription): Promise<boolean> {
   try {
     const current = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
     const appKey = new Uint8Array((sub as any).applicationServerKey || new ArrayBuffer(0));
-    if (appKey.length !== current.length) return false;
-    for (let i = 0; i < current.length; i++) if (appKey[i] !== current[i]) return false;
+    const strip = (a: Uint8Array) => a.length === 65 && a[0] === 4 ? a.slice(1) : a;
+    const c = strip(current); const k = strip(appKey);
+    if (k.length !== c.length) return false;
+    for (let i = 0; i < c.length; i++) if (k[i] !== c[i]) return false;
     return true;
   } catch { return false; }
 }
