@@ -32,18 +32,6 @@ async function ensureServiceWorker(): Promise<ServiceWorkerRegistration> {
 }
 
 
-async function subscriptionKeyMatches(sub: PushSubscription): Promise<boolean> {
-  try {
-    const current = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
-    const appKey = new Uint8Array((sub as any).applicationServerKey || new ArrayBuffer(0));
-    const strip = (a: Uint8Array) => a.length === 65 && a[0] === 4 ? a.slice(1) : a;
-    const c = strip(current); const k = strip(appKey);
-    if (k.length !== c.length) return false;
-    for (let i = 0; i < c.length; i++) if (k[i] !== c[i]) return false;
-    return true;
-  } catch { return false; }
-}
-
 interface NotificationModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -69,13 +57,10 @@ export default function NotificationModal({ isOpen, onClose }: NotificationModal
       }
       const reg = await ensureServiceWorker();
       const sub = await reg.pushManager.getSubscription();
-      if (sub && !(await subscriptionKeyMatches(sub))) {
-        // Abonnement signé avec une ancienne clé VAPID (invalide côté serveur) → purger
-        try { await sub.unsubscribe(); } catch {}
-        localStorage.removeItem('dt-engagement');
-        setStatus('disabled');
-        return;
-      }
+      // NOTE: ne PAS purger l'abonnement ici. applicationServerKey n'est PAS exposé
+      // par les navigateurs sur PushSubscription → la comparaison échouait toujours
+      // et purgeait l'abonnement à chaque ouverture du panneau (état perdu au refresh).
+      // La migration des anciennes clés VAPID a été faite côté serveur (04/12).
       setStatus(sub ? 'enabled' : 'disabled');
     } catch {
       setStatus('disabled');
