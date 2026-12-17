@@ -1,6 +1,6 @@
 ---
 title: "Pain : la farine miracle que l'on jetait à la poubelle"
-description: "Des chercheants ont créé un pain plus riche en fibres et nutriments grâce à un ingrédient qu'on jette chaque année par millions de tonnes. Voici pourquoi ça change tout."
+description: "Des chercheurs ont créé un pain plus riche en fibres et nutriments grâce à un ingrédient qu'on jette chaque année par millions de tonnes. Voici pourquoi ça change tout."
 date: "2026-12-17"
 topic: "bien-etre"
 tags: ["pain", "fibres", "anti-gaspillage", "nutrition"]
@@ -9,7 +9,7 @@ author: "DailyTrend"
 readingTime: 8
 ---
 
-Imagine que la baguette que tu achètes demain matin soit plus riche en fibres, meilleure pour ta glycémie et plus nutritive. Et que son secret ne vienne pas d'un laboratoire high-tech, mais directement de ce que l'industrie alimentaire jette aujourd'hui à la poubelle. Des chercheants viennent d'y parvenir, et c'est publié ce 14 décembre 2026 par ScienceDaily.
+Imagine que la baguette que tu achètes demain matin soit plus riche en fibres, meilleure pour ta glycémie et plus nutritive. Et que son secret ne vienne pas d'un laboratoire high-tech, mais directement de ce que l'industrie alimentaire jette aujourd'hui à la poubelle. Des chercheurs viennent d'y parvenir, et c'est publié ce 14 décembre 2026 par ScienceDaily.
 
 Leur pari semble fou : fabriquer un pain « amélioré » sans additifs de synthèse, sans processing suspect, simplement en récupérant un sous-produit que personne ne veut. Et le plus beau dans l'histoire ? Le gout n'en souffre pas.
 
