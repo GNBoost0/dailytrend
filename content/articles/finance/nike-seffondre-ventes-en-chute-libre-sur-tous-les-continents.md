@@ -116,5 +116,5 @@ Nike n'est pas mort. Mais le roi du sportswear vient d'enregistrer un trimestre 
 
 ## Sources
 - [Nike misses earnings and revenue estimates as sales drop in all key markets](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html) — CNBC Markets, 17/12/2026
-- Résultats trimestriels et communications financières historiques de Nike Inc. — CNBC Markets, couverture continue 2025-2026
-- Analyses sectorielles sur la concurrence dans le sportswear (On, Hoka, Adidas, marques chinoises) — CNBC et *Wall Street Journal*, 2026
+- [Nike : résultats inférieurs aux attentes mais prévisions annuelles confirmées — Zonebourse](https://www.zonebourse.com/actualite-bourse/nike-resultats-inferieurs-aux-attentes-mais-previsions-annuelles-confirmees-ce7850dddc8cf522), 18/12/2026
+- [Nike va limiter les embauches et les déplacements face à la baisse persistante des ventes — Zonebourse/Bloomberg](https://www.zonebourse.com/actualite-bourse/nike-prevoit-de-geler-les-embauches-et-de-reduire-ses-deplacements-rapporte-bloomberg-news-ce7850d2da89f026), 18/12/2026
