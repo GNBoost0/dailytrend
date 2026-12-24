@@ -119,8 +119,9 @@ readingTime: [nombre estimé]
 [Article complet en Markdown]
 
 ## Sources
-- [Source 1]
-- [Source 2]
+- [Source 1](url) — Média, date
+- [Source 2](url) — Média, date
+- [Source 3](url) — Média, date
 
 ## À lire aussi
 - [Titre article lié](/[topic]/[slug])
