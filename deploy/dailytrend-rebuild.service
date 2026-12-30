@@ -1,0 +1,9 @@
+[Unit]
+Description=DailyTrend — reconstruction du site après le validateur
+After=docker.service
+
+[Service]
+Type=oneshot
+User=FullDev
+ExecStart=/home/FullDev/PROJETS/dailytrend/deploy/rebuild.sh
+TimeoutStartSec=25min

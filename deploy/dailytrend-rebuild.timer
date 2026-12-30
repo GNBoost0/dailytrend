@@ -1,0 +1,12 @@
+[Unit]
+Description=DailyTrend — reconstruction quotidienne du site
+
+[Timer]
+OnCalendar=*-*-* 07:25:00
+Persistent=false
+
+[Timer]
+TriggerLimitIntervalSec=0
+
+[Install]
+WantedBy=timers.target
