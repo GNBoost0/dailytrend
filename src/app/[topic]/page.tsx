@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import ArticleCard from '@/components/ArticleCard';
 import { getTopicBySlug } from '@/lib/topics';
 import { getArticlesByTopic } from '@/lib/articles';
+import Picture from '@/components/Picture';
 
 export const dynamicParams = false;
 export async function generateStaticParams() {
@@ -29,7 +30,7 @@ export default function TopicPage({ params }: { params: { topic: string } }) {
         <div className="relative border-b" style={{borderColor:'var(--border)'}}>
           {topic.image && (
             <div className="absolute inset-0">
-              <img src={topic.image} alt="" className="w-full h-full object-cover" />
+              <Picture src={topic.image} alt="" sizes="(max-width: 1023px) 100vw, 66vw" priority className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-primary)] via-[var(--bg-primary)]/85 to-[var(--bg-primary)]/50" />
             </div>
           )}

@@ -8,3 +8,6 @@ README.md
 Dockerfile
 .dockerignore
 docker-compose*.yml
+
+# Python
+__pycache__/

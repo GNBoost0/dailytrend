@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { topics } from '@/lib/topics';
+import Picture from '@/components/Picture';
 
 interface RecapArticle {
   slug: string;
@@ -105,7 +106,7 @@ export default function DailyRecapClient({ recaps }: { recaps: RecapEntry[] }) {
               <Link href={`/${article.topic}/${article.slug}`} className="group block py-2 transition-all hover:translate-x-1 active:scale-[0.98] sm:active:scale-100 cursor-pointer" style={{ borderBottom: '1px solid var(--border)' }}>
                 <div className="flex gap-4 items-center">
                   <div className="w-24 h-16 shrink-0 rounded-lg overflow-hidden transition-transform group-hover:scale-105 group-active:scale-95" style={{ background: 'var(--bg-secondary)' }}>
-                    <img src={article.image} alt="" className="w-full h-full object-cover" />
+                    <Picture src={article.image} alt="" sizes="(max-width: 639px) 100vw, 50vw" className="w-full h-full object-cover" />
                   </div>
                   <div className="min-w-0 flex-1">
                     <h4 className="text-[15px] font-semibold leading-snug line-clamp-2 group-hover:opacity-80 transition-colors" style={{ color: 'var(--text-primary)' }}>

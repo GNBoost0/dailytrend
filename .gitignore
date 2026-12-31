@@ -5,3 +5,5 @@ out/
 .DS_Store
 *.tsbuildinfo
 data/push-subscriptions.json
+
+__pycache__/

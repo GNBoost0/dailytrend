@@ -6,6 +6,7 @@ import DailyRecap from '@/components/DailyRecap';
 import TopicCarousel from '@/components/TopicCarousel';
 import { getAllArticles } from '@/lib/articles';
 import { topics } from '@/lib/topics';
+import Picture from '@/components/Picture';
 
 export default function Home() {
   const articles = getAllArticles();
@@ -50,7 +51,7 @@ export default function Home() {
                   className="group relative overflow-hidden rounded-xl transition-all hover:opacity-90" style={{border:'1px solid var(--border)'}}>
                   <div className="aspect-[4/3] relative">
                     {topic.image ? (
-                      <img src={topic.image} alt={topic.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                      <Picture src={topic.image} alt={topic.name} sizes="(max-width: 1023px) 100vw, 50vw" priority className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     ) : (
                       <div className={`w-full h-full bg-gradient-to-br ${(topic as any).color}`} />
                     )}

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Article } from '@/lib/articles';
 import { getTopicBySlug } from '@/lib/topics';
+import Picture from '@/components/Picture';
 
 interface Props { article: Article; variant?: 'hero' | 'card' | 'compact'; }
 
@@ -16,7 +17,7 @@ export default function ArticleCard({ article, variant = 'card' }: Props) {
         <div className="grid grid-cols-1 lg:grid-cols-5 min-h-[300px] sm:min-h-[340px]">
           <div className="lg:col-span-3 relative overflow-hidden" style={{background: hasImage ? 'transparent' : undefined}}>
             {hasImage ? (
-              <img src={article.image} alt={article.title} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <Picture src={article.image} alt={article.title} sizes="(max-width: 1023px) 100vw, 60vw" priority className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             ) : (
               <div className={`w-full h-full bg-gradient-to-br ${topic?.color} flex items-center justify-center`}>
                 <span className="text-[120px] sm:text-[140px] opacity-[0.15] group-hover:opacity-[0.22] transition-all duration-700">{topic?.icon}</span>
@@ -50,7 +51,7 @@ export default function ArticleCard({ article, variant = 'card' }: Props) {
       <div className="flex gap-4 items-center">
         <div className="w-24 h-16 shrink-0 rounded-lg overflow-hidden transition-transform group-hover:scale-105 group-active:scale-95" style={{background:'var(--bg-secondary)'}}>
           {hasImage ? (
-            <img src={article.image} alt="" className="w-full h-full object-cover" />
+            <Picture src={article.image} alt="" sizes="96px" className="w-full h-full object-cover" />
           ) : (
             <div className={`w-full h-full bg-gradient-to-br ${topic?.color} flex items-center justify-center`}>
               <span className="text-sm opacity-40">{topic?.icon}</span>
@@ -77,7 +78,7 @@ export default function ArticleCard({ article, variant = 'card' }: Props) {
       <article className="tp-card h-full flex flex-col overflow-hidden transition-all duration-300 sm:hover:scale-[1.03] sm:hover:shadow-xl">
         <div className="relative aspect-[16/10] overflow-hidden" style={{background:'var(--bg-secondary)'}}>
           {hasImage ? (
-            <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
+            <Picture src={article.image} alt={article.title} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" className="w-full h-full object-cover" />
           ) : (
             <div className={`w-full h-full bg-gradient-to-br ${topic?.color} flex items-center justify-center`}>
               <span className="text-5xl opacity-[0.15] group-hover:opacity-[0.22] group-hover:scale-110 transition-all duration-500">{topic?.icon}</span>

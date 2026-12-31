@@ -8,6 +8,7 @@ import { getTopicBySlug, topics } from '@/lib/topics';
 import { remark } from 'remark';
 import html from 'remark-html';
 import gfm from 'remark-gfm';
+import Picture from '@/components/Picture';
 
 export async function generateStaticParams() {
   return getAllArticles().map(a => ({ topic: a.topic, slug: a.slug }));
@@ -40,7 +41,7 @@ export default async function ArticlePage({ params }: { params: { topic: string;
         <div className="relative border-b" style={{borderColor:'var(--border)'}}>
           {article.image && (
             <div className="absolute inset-0">
-              <img src={article.image} alt="" className="w-full h-full object-cover" />
+              <Picture src={article.image} alt="" sizes="(max-width: 767px) 100vw, 768px" priority className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-primary)] via-[var(--bg-primary)]/85 to-[var(--bg-primary)]/50" />
             </div>
           )}
@@ -63,7 +64,7 @@ export default async function ArticlePage({ params }: { params: { topic: string;
             {/* Meta — auteur avec photo, date, lecture */}
             <div className="flex flex-wrap items-center gap-4 mt-6 text-sm font-semibold text-white" style={{WebkitTextStroke:'0.8px rgba(0,0,0,0.8)'}}>
               <a href="/a-propos" className="flex items-center gap-2 hover:opacity-90 transition-opacity">
-                <img src="/images/author-julian-colpart.png" alt="Julian COLPART" className="w-9 h-9 rounded-full object-cover ring-2 ring-white/40" />
+                <Picture src="/images/author-julian-colpart.png" alt="Julian COLPART" sizes="36px" className="w-9 h-9 rounded-full object-cover ring-2 ring-white/40" />
                 <span>Julian COLPART</span>
               </a>
               <time>{dateStr}</time>
@@ -87,7 +88,7 @@ export default async function ArticlePage({ params }: { params: { topic: string;
 
               {/* Bloc auteur en bas d'article */}
               <div className="mt-12 p-6 rounded-2xl flex flex-col sm:flex-row items-center sm:items-start gap-5" style={{background:'var(--bg-secondary)', border:'1px solid var(--border)'}}>
-                <img src="/images/author-julian-colpart.png" alt="Julian COLPART" className="w-20 h-20 rounded-full object-cover shrink-0" />
+                <Picture src="/images/author-julian-colpart.png" alt="Julian COLPART" sizes="80px" className="w-20 h-20 rounded-full object-cover shrink-0" />
                 <div className="text-center sm:text-left">
                   <p className="text-base font-extrabold mb-0.5" style={{color:'var(--text-primary)'}}>Julian COLPART</p>
                   <p className="text-xs font-semibold mb-2" style={{color:'var(--accent)'}}>Fondateur & Rédacteur en chef</p>
@@ -114,7 +115,7 @@ export default async function ArticlePage({ params }: { params: { topic: string;
                       className="group relative overflow-hidden rounded-xl transition-all hover:opacity-90" style={{border:'1px solid var(--border)'}}>
                       <div className="aspect-[4/3] relative">
                         {t.image ? (
-                          <img src={t.image} alt={t.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                          <Picture src={t.image} alt={t.name} sizes="(max-width: 639px) 100vw, 33vw" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                         ) : (
                           <div className={`w-full h-full bg-gradient-to-br ${(t as any).color}`} />
                         )}

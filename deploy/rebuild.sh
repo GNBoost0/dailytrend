@@ -7,6 +7,8 @@ PORT=3013
 log() { echo "[$(date '+%F %T')] $*"; }
 cd "$REPO" || { log "dépôt inaccessible"; exit 1; }
 TAG="dailytrend:$(date +%Y%m%d-%H%M%S)"
+# Variantes d'images manquantes (nouvelles images du jour). Échec = avertissement, pas bloquant.
+python3 scripts/optimize-images.py >/tmp/dt-images.log 2>&1 || { log "⚠️ variantes d'images: voir /tmp/dt-images.log"; tail -3 /tmp/dt-images.log; }
 docker build -q -t "$TAG" "$REPO" > /tmp/dt-docker-build.log 2>&1 || { log "build échoué"; tail -5 /tmp/dt-docker-build.log; exit 1; }
 docker run -d --name dailytrend-web-new --restart unless-stopped -p 127.0.0.1:3014:3000 "$TAG" >/dev/null || { log "démarrage échoué"; exit 1; }
 sleep 4
